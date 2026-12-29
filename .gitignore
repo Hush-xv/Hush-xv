@@ -3,5 +3,8 @@ node_modules/
 dist/
 profile-3d-contrib/
 assets/banner.jpg
+assets/banner.png
+assets/terminal-dark.svg
+assets/terminal-light.svg
 *.img
 wh.json

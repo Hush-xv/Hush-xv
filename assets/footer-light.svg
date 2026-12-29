@@ -1,0 +1,39 @@
+<svg width="840" height="106" viewBox="0 0 840 106" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="波浪页脚">
+  <defs>
+    <clipPath id="footerClipLight">
+      <rect x="1" y="1" width="838" height="104" rx="14"/>
+    </clipPath>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="seaLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="traceLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#9333EA" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footerClipLight)">
+    <rect width="840" height="106" fill="url(#bgLight)"/>
+
+    <path d="M-120,60 C40,30 180,86 360,58 C540,30 680,86 840,58 C920,44 960,60 960,60 L960,110 L-120,110 Z" fill="url(#seaLight)" opacity="0.24">
+      <animateTransform attributeName="transform" type="translate" values="-50,0; 50,0; -50,0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120,74 C60,48 220,96 420,72 C620,48 760,96 960,72 L960,110 L-120,110 Z" fill="url(#seaLight)" opacity="0.42">
+      <animateTransform attributeName="transform" type="translate" values="40,0; -40,0; 40,0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120,60 C40,30 180,86 360,58 C540,30 680,86 840,58 C920,44 960,60 960,60" fill="none" stroke="url(#traceLight)" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="-50,0; 50,0; -50,0" dur="10s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="420" y="42" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#0E7490" opacity="0.88" letter-spacing="1.6">✦ KEEP BUILDING · KEEP SHIPPING · HUSH-XV ✦</text>
+  </g>
+
+  <rect x="1" y="1" width="838" height="104" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+</svg>

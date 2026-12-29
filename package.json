@@ -1,17 +1,18 @@
 {
   "name": "github-profile",
   "version": "1.0.0",
-  "description": "<div align=\"center\">\r   <img width=\"100%\" src=\"assets/banner.svg\" alt=\"banner\"/>",
+  "description": "GitHub profile README automation & asset generator",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "banner": "node scripts/refresh-banner.mjs",
+    "terminal": "node scripts/render-terminal.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Hush-xv/Hush-xv.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Hush-xv",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {

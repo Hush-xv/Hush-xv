@@ -1,0 +1,50 @@
+<svg width="840" height="106" viewBox="0 0 840 106" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="波浪页脚">
+  <defs>
+    <clipPath id="footerClipDark">
+      <rect x="1" y="1" width="838" height="104" rx="14"/>
+    </clipPath>
+    <linearGradient id="seaDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="traceDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#F0ABFC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="glowDark" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#footerClipDark)">
+    <rect width="840" height="106" fill="#060B18"/>
+    <ellipse cx="420" cy="48" rx="220" ry="90" fill="url(#glowDark)">
+      <animateTransform attributeName="transform" type="translate" values="-20,0; 20,6; -20,0" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <g fill="#E2E8F0">
+      <circle cx="110" cy="24" r="1.2"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="265" cy="18" r="1.1"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="465" cy="28" r="1.3"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="20" r="1.1"><animate attributeName="opacity" values="0.85;0.15;0.85" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="30" r="1.3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" begin="1s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <path d="M-120,58 C40,26 180,86 360,56 C540,26 680,86 840,56 C920,42 960,58 960,58 L960,110 L-120,110 Z" fill="url(#seaDark)" opacity="0.45">
+      <animateTransform attributeName="transform" type="translate" values="-50,0; 50,0; -50,0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120,72 C60,44 220,96 420,70 C620,44 760,96 960,70 L960,110 L-120,110 Z" fill="url(#seaDark)" opacity="0.72">
+      <animateTransform attributeName="transform" type="translate" values="40,0; -40,0; 40,0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-120,58 C40,26 180,86 360,56 C540,26 680,86 840,56 C920,42 960,58 960,58" fill="none" stroke="url(#traceDark)" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="-50,0; 50,0; -50,0" dur="10s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="420" y="42" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#CBD5E1" opacity="0.88" letter-spacing="1.6">✦ KEEP BUILDING · KEEP SHIPPING · HUSH-XV ✦</text>
+  </g>
+
+  <rect x="1" y="1" width="838" height="104" rx="14" fill="none" stroke="#1F2937" stroke-width="1"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg width="840" height="258" viewBox="0 0 840 258" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hush-xv terminal">
+  <defs>
+    <clipPath id="termClip-dark">
+      <rect x="1" y="1" width="838" height="256" rx="14"/>
+    </clipPath>
+    <linearGradient id="barGrad-dark" x1="136" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="60%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#F0ABFC"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#termClip-dark)">
+    <rect width="840" height="258" fill="#0D1117"/>
+    <rect width="840" height="36" fill="#161B22"/>
+    <line x1="0" y1="36" x2="840" y2="36" stroke="#1F2937" stroke-width="1"/>
+
+    <!-- 右下角示波器装饰波形 -->
+    <path d="M510 222 L545 222 L556 196 L568 238 L582 178 L596 242 L610 202 L622 222 L668 222 L680 204 L692 232 L704 190 L718 236 L730 222 L820 222"
+          fill="none" stroke="#22D3EE" stroke-opacity="0.14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 窗口按钮 -->
+    <circle cx="22" cy="18" r="5.5" fill="#FF5F56"/>
+    <circle cx="40" cy="18" r="5.5" fill="#FFBD2E"/>
+    <circle cx="58" cy="18" r="5.5" fill="#27C93F"/>
+
+    <!-- 标题与串口状态 -->
+    <text x="420" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8B949E">hush-xv@bench — zsh — RTT / USB-PD / Tools</text>
+    <circle cx="718" cy="18" r="3.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="728" y="22" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8B949E">115200 8N1</text>
+
+    <!-- 终端正文 -->
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+      <text x="26" y="66"><tspan fill="#34D399">$</tspan> <tspan fill="#67E8F9">whoami</tspan></text>
+      <text x="26" y="88" fill="#E6EDF3">Hush-xv  <tspan fill="#8B949E">//</tspan>  Embedded Firmware · Host Tools · Tinkerer  <tspan fill="#8B949E">@ Nanjing</tspan></text>
+
+      <text x="26" y="118"><tspan fill="#34D399">$</tspan> <tspan fill="#67E8F9">cat bench.toml</tspan></text>
+      <text x="26" y="140"><tspan fill="#F0ABFC">focus</tspan><tspan x="102" fill="#8B949E">=</tspan><tspan x="118" fill="#E6EDF3">["MCU / RTOS", "USB-PD &amp; WebUSB", "Desktop Host Tools"]</tspan></text>
+      <text x="26" y="162"><tspan fill="#F0ABFC">shipping</tspan><tspan x="102" fill="#8B949E">=</tspan><tspan x="118" fill="#E6EDF3">[&quot;xSerial&quot;, &quot;BatteryHub-Codex-Quota&quot;]</tspan></text>
+      <text x="26" y="184"><tspan fill="#F0ABFC">motto</tspan><tspan x="102" fill="#8B949E">=</tspan><tspan x="118" fill="#E6EDF3">"顺手把一切工具化，记录技术与生活"</tspan></text>
+
+      <text x="26" y="210"><tspan fill="#34D399">$</tspan> <tspan fill="#67E8F9">probe --signal curiosity</tspan></text>
+      <text x="26" y="227" fill="#8B949E">curiosity</text>
+      <rect x="136" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="147" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="158" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="169" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="180" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="191" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="202" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="213" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="224" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="235" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="246" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="257" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="268" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="279" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="290" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="301" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="312" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="323" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="334" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="345" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="356" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="367" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="378" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/><rect x="389" y="216" width="7" height="12" rx="2" fill="url(#barGrad-dark)"/>
+      <text x="412" y="227" fill="#67E8F9" font-weight="600">100%</text>
+      <text x="456" y="227" fill="#34D399">[LOCKED]</text>
+      <rect x="530" y="215" width="8" height="14" rx="1.5" fill="#67E8F9">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="838" height="256" rx="14" fill="none" stroke="#1F2937" stroke-width="1"/>
+</svg>
